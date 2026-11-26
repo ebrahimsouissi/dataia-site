@@ -1,0 +1,1125 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dataïa — أرقامك، أخيرًا واضحة.</title>
+<meta name="description" content="لوحات قيادة شهرية للمؤسسات الصغرى والمتوسطة التونسية: المبيعات والمخزون والديون غير المسددة مجمّعة ومشروحة كل شهر، دون توظيف محلل. تشخيص مجاني لمدة 45 دقيقة.">
+<meta property="og:title" content="Dataïa — أرقامك، أخيرًا واضحة.">
+<meta property="og:description" content="مبيعاتك ومخزونك وديونك غير المسددة في لوحة قيادة واضحة تُحدَّث كل شهر. تشخيص مجاني.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_TN">
+<meta property="og:url" content="https://dataia.tn/ar.html">
+<meta property="og:image" content="https://dataia.tn/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="fr" href="https://dataia.tn/">
+<link rel="alternate" hreflang="en" href="https://dataia.tn/en.html">
+<link rel="alternate" hreflang="ar" href="https://dataia.tn/ar.html">
+<link rel="alternate" hreflang="x-default" href="https://dataia.tn/">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-4 -4 128 175'%3E%3Cpolygon fill='%2374B4DA' points='20,0 70,0 52,40 0,40'/%3E%3Cpolygon fill='%233D7CC4' points='0,44 50,44 72,84 50,124 0,124 22,84'/%3E%3Cpolygon fill='%230B2459' points='0,128 50,128 70,167 20,167'/%3E%3Cpolygon fill='%2310367D' points='74,0 120,84 74,167 56,130 78,84 56,40'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://unpkg.com/@phosphor-icons/web@2.1.1"></script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"بياناتي غير مرتبة. هل يمكنكم العمل بها رغم ذلك؟","acceptedAnswer":{"@type":"Answer","text":"نعم. التنظيف جزء من العمل، بل هو أول ما نبدأ به."}},
+{"@type":"Question","name":"هل تبقى أرقامي سرية؟","acceptedAnswer":{"@type":"Answer","text":"نعم. نوقّع اتفاقية سرية منذ اللقاء الأول، قبل أن تشارك أي معلومة."}},
+{"@type":"Question","name":"كم تكلف لوحة القيادة؟","acceptedAnswer":{"@type":"Answer","text":"التشخيص مجاني. بعد ذلك، أسعارنا ثابتة ومعلنة قبل البدء."}}
+]}
+</script>
+<style>
+  /* Valeurs de marque : brand book Dataïa v1.0 (prioritaire sur les valeurs par défaut du skill landing-page-design) */
+  :root{
+    color-scheme:light;
+    --bleu:#10367D; --ciel:#74B4DA; --gris:#EBEBEB; --ardoise:#3F5277;
+    --nuit:#0B2459; --moyen:#3D7CC4; --comp:#B8C2D1; --fond:#F6F7F9;
+    --ease:cubic-bezier(.22,1,.36,1);
+  }
+  *{box-sizing:border-box;margin:0;padding:0;min-width:0}
+  html{scroll-behavior:smooth;scroll-padding-top:96px}
+  body{font-family:Inter,Arial,sans-serif;font-size:16px;line-height:24px;color:var(--bleu);background:#fff;overflow-x:clip}
+  img,svg{display:block}
+  a{color:inherit}
+  :focus-visible{outline:3px solid var(--ciel);outline-offset:2px;border-radius:8px}
+
+  /* Styles de texte nommés (échelle Tailwind) */
+  .heading-1{font:700 48px/48px Outfit,Arial,sans-serif;text-wrap:balance}
+  .heading-2{font:700 36px/40px Outfit,Arial,sans-serif;text-wrap:balance}
+  .heading-5{font:600 24px/32px Outfit,Arial,sans-serif;text-wrap:balance}
+  .title-1{font-weight:600;font-size:20px;line-height:28px}
+  .title-3{font-weight:500;font-size:16px;line-height:24px}
+  .body-1{font-weight:600}
+  .body-3{font-weight:400;color:var(--ardoise);text-wrap:pretty}
+  .body-big{font-size:18px;line-height:28px;text-wrap:pretty}
+  .caption-1{font-weight:500;font-size:14px;line-height:20px}
+  .caption-2{font-size:14px;line-height:20px;color:var(--ardoise)}
+  .caption-5{font-size:12px;line-height:16px;color:var(--ardoise)}
+  .num{font-family:Outfit,Arial,sans-serif;font-weight:700}
+  .ph{background:rgba(116,180,218,.22);border-radius:4px;padding:0 4px;white-space:nowrap}
+
+  .wrap{max-width:1152px;margin:0 auto;padding:0 48px}
+  .band{padding:96px 0}
+  .alt{background:var(--fond)}
+  .head{max-width:680px;margin-bottom:48px}
+  .head p{margin-top:16px}
+  .bars{display:flex;gap:8px;margin-top:16px}
+  .bars span{height:4px;border-radius:2px;background:var(--bleu);width:40px}
+  .bars span+span{background:var(--ciel);width:16px}
+
+  /* Boutons */
+  .btn{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:16px;line-height:24px;text-decoration:none;border:0;cursor:pointer;border-radius:999px;padding:12px 24px;font-family:inherit;transition:background-color .3s var(--ease),transform .3s var(--ease)}
+  .btn:active{transform:scale(.98)}
+  .btn-ciel{background:var(--ciel);color:var(--nuit)}
+  .btn-ciel:hover{background:#8ec3e2}
+  .btn-bleu{background:var(--bleu);color:#fff}
+  .btn-bleu:hover{background:var(--nuit)}
+  .btn-sm{font-size:14px;line-height:20px;padding:8px 16px}
+  .lien{color:#fff;font-weight:500;text-underline-offset:4px;display:inline-flex;align-items:center;gap:8px}
+  .lien:hover{color:var(--ciel)}
+
+  /* Navigation flottante */
+  .skip{position:absolute;left:16px;top:-64px;background:#fff;padding:8px 16px;border-radius:8px;z-index:50;transition:top .3s var(--ease)}
+  .skip:focus{top:16px}
+  .nav{position:fixed;top:16px;left:50%;transform:translateX(-50%);z-index:30;display:flex;align-items:center;gap:32px;padding:8px 8px 8px 24px;border-radius:999px;background:rgba(255,255,255,.82);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid rgba(16,54,125,.1);box-shadow:0 8px 24px rgba(11,36,89,.08);width:max-content;max-width:calc(100% - 32px)}
+  .logo{display:flex;align-items:center;gap:8px;text-decoration:none}
+  .logo svg{height:28px;width:auto}
+  .logo-word{font:700 24px/32px Outfit,Arial,sans-serif;color:var(--bleu)}
+  .nav ul{display:flex;gap:24px;list-style:none}
+  .nav ul a{text-decoration:none;font-weight:500;font-size:14px;line-height:20px;padding:8px 0;border-bottom:2px solid transparent;transition:border-color .3s var(--ease)}
+  .nav ul a:hover{color:var(--moyen)}
+  .nav ul a[aria-current=true]{border-color:var(--ciel)}
+  .toggle{display:none;width:44px;height:44px;border:0;background:transparent;border-radius:999px;cursor:pointer;position:relative}
+  .toggle span{position:absolute;left:12px;width:20px;height:2px;background:var(--bleu);border-radius:2px;transition:transform .5s var(--ease),opacity .3s var(--ease)}
+  .toggle span:nth-child(1){top:16px}.toggle span:nth-child(2){top:21px}.toggle span:nth-child(3){top:26px}
+  .open .toggle span:nth-child(1){transform:translateY(5px) rotate(45deg)}
+  .open .toggle span:nth-child(2){opacity:0}
+  .open .toggle span:nth-child(3){transform:translateY(-5px) rotate(-45deg)}
+  .panel{position:fixed;inset:0;z-index:25;background:rgba(255,255,255,.94);backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px);padding:112px 24px 40px;display:flex;flex-direction:column;gap:8px;opacity:0;pointer-events:none;transition:opacity .3s var(--ease)}
+  .panel.on{opacity:1;pointer-events:auto}
+  .panel a{font:700 30px/36px Outfit,Arial,sans-serif;text-decoration:none;padding:12px 0;opacity:0;transform:translateY(24px);transition:opacity .5s var(--ease),transform .5s var(--ease)}
+  .panel.on a{opacity:1;transform:none}
+  .panel .btn{margin-top:24px;align-self:flex-start;font:600 16px/24px Inter,Arial,sans-serif;padding:12px 24px}
+
+  /* Hero */
+  .hero{background:var(--bleu);color:#fff;padding:160px 0 96px;position:relative;overflow:hidden}
+  .hero .wrap{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+  .hero h1,.hero .sub{max-width:680px}
+  .hero .sub{color:#dbe6f3;margin:24px 0 32px}
+  .hero .ctas{display:flex;gap:24px;align-items:center;flex-wrap:wrap}
+  .proof{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:32px;color:#dbe6f3}
+  .proof span{display:inline-flex;align-items:center;gap:8px}
+  .proof i{color:var(--ciel);font-size:20px}
+  .facette{position:absolute;width:240px;height:120px;background:var(--ciel);opacity:.12;transform:skewX(-30deg)}
+  .demo{background:#fff;border-radius:24px;padding:24px;color:var(--bleu);box-shadow:0 24px 48px rgba(0,0,0,.18)}
+  .demo-top{display:flex;justify-content:space-between;margin-bottom:16px}
+  .kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:16px}
+  .kpi{background:var(--gris);border-radius:16px;padding:12px}
+  .kpi.on{background:var(--bleu);color:#fff}
+  .kpi .num{font-size:18px;line-height:28px;display:block}
+  .kpi .caption-5{color:inherit;opacity:.85;display:block}
+  .chart{display:flex;align-items:flex-end;gap:8px;height:150px}
+  .chart div{flex:1;background:var(--ciel);border-radius:8px 8px 0 0;transform-origin:bottom}
+  .chart .now{background:var(--bleu)}
+  .chart .prev{background:var(--comp)}
+  .chart-x{display:flex;gap:8px;margin-top:8px}
+  .chart-x span{flex:1;text-align:center}
+  .src{margin-top:12px;padding-top:8px;border-top:1px solid var(--gris)}
+
+
+  /* Bénéfices */
+  .benefs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+  .benef{background:#fff;border:1px solid var(--gris);border-radius:16px;padding:24px;transition:transform .5s var(--ease),border-color .3s var(--ease)}
+  .benef:hover{transform:translateY(-4px);border-color:var(--ciel)}
+  .ico{width:48px;height:48px;border-radius:12px;background:rgba(116,180,218,.2);display:grid;place-items:center;font-size:24px;color:var(--bleu);margin-bottom:16px}
+  .benef .title-1{margin-bottom:8px}
+
+  /* Révélation du slogan */
+  .reveal{max-width:880px}
+  .reveal .w{color:rgba(16,54,125,.28);transition:color .6s var(--ease)}
+  .reveal .w.on{color:var(--bleu)}
+  .reveal .w.ciel.on{color:var(--moyen)}
+
+  /* Comment ça marche */
+  .steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;counter-reset:s}
+  .step{background:#fff;border-radius:16px;padding:32px;border:1px solid var(--gris);position:relative}
+  .step .n{font:700 36px/40px Outfit,Arial,sans-serif;color:var(--ciel);margin-bottom:16px}
+  .step .title-1{margin-bottom:8px}
+  .step .tag{display:inline-block;margin-top:16px;background:var(--fond);border-radius:999px;padding:4px 12px}
+
+  /* Offre */
+  .cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+  .card{background:#fff;border-radius:16px;padding:24px;display:flex;flex-direction:column;border:1px solid var(--gris)}
+  .card .caption-5{font-weight:600;color:var(--moyen);letter-spacing:.04em;margin-bottom:8px}
+  .card .title-1{margin-bottom:12px}
+  .card p{flex:1}
+  .prix{margin-top:24px;padding-top:16px;border-top:1px solid var(--gris);font:700 20px/28px Outfit,Arial,sans-serif}
+  .card.mise{background:var(--bleu);border-color:var(--bleu);color:#fff}
+  .card.mise .body-3{color:#dbe6f3}.card.mise .caption-5{color:var(--ciel)}.card.mise .prix{border-color:rgba(255,255,255,.2)}
+
+  /* Preuve */
+  .proofgrid{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:stretch}
+  .ba{border-radius:16px;padding:24px;border:1px solid var(--gris);background:#fff}
+  .ba .caption-1{margin-bottom:16px;color:var(--ardoise)}
+  .xl{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:2px;border-radius:8px;overflow:hidden;background:var(--gris)}
+  .xl div{background:#fff;height:24px}
+  .xl div:nth-child(-n+5){background:#dfe3ea}
+  .cas{background:var(--bleu);color:#fff;border-radius:16px;padding:32px;display:flex;flex-direction:column;justify-content:space-between;gap:24px}
+  .cas .quote{font:600 24px/32px Outfit,Arial,sans-serif}
+  .cas .caption-2{color:#dbe6f3}
+
+  /* FAQ */
+  .faq{max-width:800px}
+  details{border-bottom:1px solid var(--gris)}
+  summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:24px 0;font-weight:600;font-size:18px;line-height:28px}
+  summary::-webkit-details-marker{display:none}
+  summary i{font-size:20px;transition:transform .5s var(--ease);flex:none}
+  details[open] summary i{transform:rotate(45deg)}
+  details p{padding:0 0 24px;max-width:680px}
+
+  /* CTA final + formulaire */
+  .cta{background:var(--bleu);color:#fff;border-radius:24px;padding:64px 48px;display:grid;grid-template-columns:1fr 1fr;gap:48px;position:relative;overflow:hidden}
+  .cta .body-big{color:#dbe6f3;margin-top:16px}
+  .cta .proof{margin-top:24px}
+  form{background:#fff;color:var(--bleu);border-radius:16px;padding:24px;display:grid;gap:16px;position:relative}
+  .row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  label{display:grid;gap:8px;font-weight:500;font-size:14px;line-height:20px}
+  input,textarea{font:16px/24px Inter,Arial,sans-serif;color:var(--bleu);border:1px solid #cfd6e0;border-radius:8px;padding:8px 12px;width:100%;transition:border-color .3s var(--ease)}
+  input:focus,textarea:focus{outline:none;border-color:var(--moyen);box-shadow:0 0 0 3px rgba(116,180,218,.35)}
+  .err{display:none;color:#B42318;font-size:12px;line-height:16px;font-weight:500}
+  .bad input{border-color:#B42318}
+  .bad .err{display:block}
+  form .btn{justify-content:center}
+  .ok{display:none;background:var(--fond);border-radius:8px;padding:12px 16px;font-size:14px;line-height:20px}
+  .ok.on{display:block}
+  .direct{display:flex;flex-wrap:wrap;gap:8px 24px;padding-top:8px;border-top:1px solid var(--gris)}
+  .direct span{display:inline-flex;align-items:center;gap:8px}
+
+  footer{padding:48px 0;margin-top:96px;border-top:1px solid var(--gris)}
+  footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+  footer nav{display:flex;gap:24px;flex-wrap:wrap}
+  footer nav a{text-decoration:none}
+  footer nav a:hover{text-decoration:underline}
+  #mentions{max-width:680px;margin-top:24px}
+
+  /* Apparition au scroll */
+  .rise{opacity:0;transform:translateY(32px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+  .rise.seen{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){
+    .rise{transform:none;transition:opacity .3s linear}
+    .reveal .w{color:var(--bleu)!important;transition:none}
+    .panel a{transform:none}
+    html{scroll-behavior:auto}
+  }
+
+  @media (max-width:1000px){
+    .benefs,.cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .hero .wrap,.cta,.proofgrid{grid-template-columns:1fr}
+  }
+  @media (max-width:860px){
+    .nav ul,.nav .btn{display:none}
+    .toggle{display:block}
+    .nav{left:16px;right:16px;transform:none;width:auto;justify-content:space-between;padding:4px 4px 4px 16px}
+  }
+  @media (max-width:640px){
+    .wrap{padding:0 16px}
+    .band{padding:64px 0}
+    .hero{padding:112px 0 64px}
+    .heading-1{font-size:36px;line-height:40px}
+    .heading-2{font-size:30px;line-height:36px}
+    .reveal.heading-1{font-size:30px;line-height:36px}
+    .benefs,.cards,.steps,.row{grid-template-columns:1fr}
+    .cta{padding:40px 16px;border-radius:16px}
+    .kpi{padding:8px}.kpi .num{font-size:14px;line-height:20px}
+    .chart{height:120px}
+  }
+
+  /* Assistant FAQ */
+  .bot-btn{position:fixed;right:24px;bottom:24px;z-index:40;display:inline-flex;align-items:center;gap:8px;background:var(--bleu);color:#fff;border:0;border-radius:999px;padding:12px 20px;font:600 16px/24px Inter,Arial,sans-serif;cursor:pointer;box-shadow:0 12px 32px rgba(11,36,89,.28);transition:transform .3s var(--ease),background-color .3s var(--ease)}
+  .bot-btn:hover{background:var(--nuit);transform:translateY(-2px)}
+  .bot-btn:active{transform:scale(.98)}
+  .bot-btn i{font-size:20px}
+  .bot{position:fixed;right:24px;bottom:96px;z-index:40;width:380px;max-width:calc(100% - 32px);height:560px;max-height:calc(100vh - 128px);background:#fff;border-radius:24px;box-shadow:0 24px 64px rgba(11,36,89,.28);display:flex;flex-direction:column;overflow:hidden;opacity:0;transform:translateY(24px);pointer-events:none;transition:opacity .3s var(--ease),transform .5s var(--ease)}
+  .bot.on{opacity:1;transform:none;pointer-events:auto}
+  .bot-head{background:var(--bleu);color:#fff;padding:16px 16px 16px 24px;display:flex;align-items:center;gap:12px}
+  .bot-head .av{width:40px;height:40px;border-radius:12px;background:#fff;display:grid;place-items:center;flex:none}
+  .bot-head .av svg{height:24px}
+  .bot-head .t{flex:1}
+  .bot-head .caption-5{color:#dbe6f3}
+  .bot-x{width:44px;height:44px;border:0;border-radius:999px;background:transparent;color:#fff;font-size:20px;cursor:pointer;display:grid;place-items:center;transition:background-color .3s var(--ease)}
+  .bot-x:hover{background:rgba(255,255,255,.12)}
+  .bot-log{flex:1;overflow-y:auto;padding:16px;display:flex;flex-direction:column;gap:8px;background:var(--fond)}
+  .msg{max-width:85%;padding:8px 12px;border-radius:16px;font-size:14px;line-height:20px;white-space:pre-line;animation:pop .5s var(--ease)}
+  .msg.b{background:#fff;color:var(--bleu);border:1px solid var(--gris);border-bottom-left-radius:4px;align-self:flex-start}
+  .msg.u{background:var(--bleu);color:#fff;border-bottom-right-radius:4px;align-self:flex-end}
+  .msg a{color:var(--moyen);font-weight:600}
+  .typing{display:inline-flex;gap:4px;padding:12px}
+  .typing span{width:6px;height:6px;border-radius:50%;background:var(--comp);animation:blink 1s infinite}
+  .typing span:nth-child(2){animation-delay:.15s}.typing span:nth-child(3){animation-delay:.3s}
+  @keyframes blink{50%{opacity:.3}}
+  @keyframes pop{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;padding:8px 16px;background:var(--fond);border-top:1px solid var(--gris)}
+  .chip{border:1px solid var(--comp);background:#fff;color:var(--bleu);border-radius:999px;padding:4px 12px;font:500 12px/16px Inter,Arial,sans-serif;cursor:pointer;transition:border-color .3s var(--ease),background-color .3s var(--ease)}
+  .chip:hover{border-color:var(--moyen);background:rgba(116,180,218,.12)}
+  .bot-form{display:flex;gap:8px;padding:12px 16px;border-top:1px solid var(--gris)}
+  .bot-form input{flex:1}
+  .bot-form button{width:44px;height:44px;flex:none;border:0;border-radius:999px;background:var(--bleu);color:#fff;font-size:20px;cursor:pointer;display:grid;place-items:center;transition:background-color .3s var(--ease)}
+  .bot-form button:hover{background:var(--nuit)}
+  .bot-note{padding:0 16px 8px;text-align:center}
+  @media (max-width:640px){
+    .bot-btn{right:16px;bottom:16px}
+    .bot{right:16px;left:16px;bottom:80px;width:auto;max-width:none}
+  }
+  @media (prefers-reduced-motion:reduce){.msg{animation:none}.bot{transform:none}}
+
+  /* Langues */
+  .langs{display:flex;gap:2px;align-items:center}
+  .langs a{min-width:28px;height:28px;padding:0 6px;display:grid;place-items:center;border-radius:999px;text-decoration:none;font-weight:600;font-size:12px;line-height:16px;color:var(--ardoise);transition:background-color .3s var(--ease),color .3s var(--ease)}
+  .langs a:hover{background:rgba(116,180,218,.2);color:var(--bleu)}
+  .langs a[aria-current=page]{background:var(--bleu);color:#fff}
+  .langs a[lang=ar]{font-family:'IBM Plex Sans Arabic',Arial,sans-serif;font-size:14px}
+  .panel .langs{margin-top:24px;gap:8px}
+  .panel .langs a{font:600 14px/20px Inter,Arial,sans-serif;opacity:1;transform:none;min-width:36px;height:36px;padding:0 8px;border:1px solid var(--comp)}
+  .panel .langs a[lang=ar]{font-family:'IBM Plex Sans Arabic',Arial,sans-serif}
+  @media (max-width:860px){.nav>.langs{margin-inline-start:auto}}
+
+  /* Arabe : IBM Plex Sans Arabic, même hiérarchie (brand book p.13), sens de lecture droite à gauche */
+  [dir=rtl] body,[dir=rtl] input,[dir=rtl] textarea,[dir=rtl] .btn,[dir=rtl] .chip,[dir=rtl] .bot-btn{font-family:'IBM Plex Sans Arabic',Inter,Arial,sans-serif}
+  [dir=rtl] .heading-1,[dir=rtl] .heading-2,[dir=rtl] .heading-5,[dir=rtl] .prix,[dir=rtl] .cas .quote,[dir=rtl] .panel a,[dir=rtl] .step .n{font-family:'IBM Plex Sans Arabic',Outfit,Arial,sans-serif}
+  [dir=rtl] .heading-1{line-height:1.25}
+  [dir=rtl] .heading-2{line-height:1.3}
+  [dir=rtl] .card .caption-5{letter-spacing:0}
+  [dir=rtl] .nav{padding:8px 24px 8px 8px}
+  [dir=rtl] .skip{left:auto;right:16px}
+  [dir=rtl] .ph-arrow-right,[dir=rtl] .ph-paper-plane-right{transform:scaleX(-1)}
+  [dir=rtl] .bot-btn{right:auto;left:24px}
+  [dir=rtl] .bot{right:auto;left:24px}
+  [dir=rtl] .msg.b{border-bottom-left-radius:16px;border-bottom-right-radius:4px}
+  [dir=rtl] .msg.u{border-bottom-right-radius:16px;border-bottom-left-radius:4px}
+  [dir=rtl] .facette{transform:skewX(30deg)}
+  [dir=rtl] .num,[dir=rtl] .logo-word{font-family:Outfit,Arial,sans-serif}
+  @media (max-width:860px){[dir=rtl] .nav{padding:4px 16px 4px 4px}}
+  @media (max-width:640px){[dir=rtl] .bot-btn{left:16px}[dir=rtl] .bot{left:16px;right:16px}}
+
+  /* Fond animé : grille de points, lueurs, facettes du logo, courbes de données */
+  .hero .wrap{position:relative;z-index:1}
+  .cta>*:not(.fx):not(.facette){position:relative;z-index:1}
+  .fx{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+  .fx-grid{position:absolute;inset:-28px;background-image:radial-gradient(rgba(116,180,218,.55) 1px,transparent 1.6px);background-size:28px 28px;-webkit-mask-image:radial-gradient(ellipse 75% 70% at 72% 42%,#000 0%,transparent 75%);mask-image:radial-gradient(ellipse 75% 70% at 72% 42%,#000 0%,transparent 75%);opacity:.6;animation:fx-pan 30s linear infinite}
+  .fx-glow{position:absolute;border-radius:50%;filter:blur(70px);animation:fx-drift 16s ease-in-out infinite alternate}
+  .fx-glow.g1{width:520px;height:520px;right:-120px;top:-160px;background:rgba(116,180,218,.28)}
+  .fx-glow.g2{width:420px;height:420px;left:-160px;bottom:-200px;background:rgba(61,124,196,.35);animation-duration:21s;animation-direction:alternate-reverse}
+  .fx-f{position:absolute;width:var(--w);height:calc(var(--w) * .5);transform:skewX(-30deg);background:linear-gradient(135deg,rgba(116,180,218,.22),rgba(61,124,196,.05));border:1px solid rgba(116,180,218,.28);border-radius:2px;animation:fx-float var(--t) ease-in-out var(--dl,0s) infinite alternate}
+  .fx-f.dk{background:linear-gradient(135deg,rgba(11,36,89,.55),rgba(11,36,89,.15));border-color:rgba(116,180,218,.14)}
+  .fx-lines{position:absolute;left:0;right:0;bottom:0;width:100%;height:46%;opacity:.5}
+  .fx-lines polyline{fill:none;stroke:#74B4DA;stroke-width:1.5;vector-effect:non-scaling-stroke;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;animation:fx-trace 9s cubic-bezier(.45,0,.25,1) var(--dl,0s) infinite}
+  .fx-lines polyline.b{stroke:#3D7CC4;stroke-width:1}
+  .fx-dot{position:absolute;width:6px;height:6px;border-radius:50%;background:#9CD0F0;box-shadow:0 0 12px 3px rgba(116,180,218,.7);opacity:0;animation:fx-blink 4.5s ease-in-out var(--dl,0s) infinite}
+  @keyframes fx-pan{to{transform:translate(28px,28px)}}
+  @keyframes fx-drift{to{transform:translate(-60px,40px) scale(1.12)}}
+  @keyframes fx-float{from{translate:0 0;opacity:.75}to{translate:var(--x,0px) -30px;opacity:1}}
+  @keyframes fx-trace{0%{stroke-dashoffset:1;opacity:0}8%{opacity:1}55%{stroke-dashoffset:0;opacity:1}85%{stroke-dashoffset:0;opacity:0}100%{stroke-dashoffset:0;opacity:0}}
+  @keyframes fx-blink{0%,100%{opacity:0;transform:scale(.6)}45%{opacity:1;transform:scale(1)}60%{opacity:.8}}
+  @media (max-width:640px){.fx .hide-sm{display:none}.fx-grid{opacity:.3}.fx-lines{height:30%}}
+  @media (prefers-reduced-motion:reduce){.fx *{animation:none!important}.fx-lines polyline{stroke-dashoffset:0}.fx-dot{opacity:.8}}
+
+  /* Section « pouls » : courbe cinématique en 3D (inspirée du style data/cinéma) */
+  .cine{position:relative;overflow:hidden;background:radial-gradient(ellipse 60% 55% at 70% 30%,#123067 0%,#081A3D 45%,#040B1E 100%);color:#fff;padding:112px 0 120px;isolation:isolate}
+  .cine .wrap{position:relative;z-index:2}
+  .cine-bg{position:absolute;inset:0;pointer-events:none;z-index:0}
+  .cine-grid{position:absolute;inset:0;background-image:linear-gradient(rgba(116,180,218,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(116,180,218,.07) 1px,transparent 1px);background-size:64px 64px;-webkit-mask-image:radial-gradient(ellipse 70% 60% at 60% 50%,#000,transparent 80%);mask-image:radial-gradient(ellipse 70% 60% at 60% 50%,#000,transparent 80%)}
+  .cine-tubes{position:absolute;right:-6%;top:-10%;width:52%;height:120%;opacity:.5}
+  .cine-tubes path{fill:none;stroke:rgba(184,194,209,.35);stroke-width:1.2}
+  .cine-head{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:48px;align-items:end;margin-bottom:40px}
+  .cine-title{font:600 clamp(40px,6.4vw,88px)/.98 Outfit,Arial,sans-serif;letter-spacing:.01em;text-wrap:balance}
+  .cine-title em{font-style:normal;color:#74B4DA}
+  .cine-head p{color:#B8C8E0;max-width:460px}
+  .cine-sphere{position:absolute;z-index:1;width:clamp(140px,17vw,250px);aspect-ratio:1;right:2%;top:400px;border-radius:50%;background:radial-gradient(circle at 34% 30%,#DCE6F3 0%,#9FB2CF 45%,#5D7299 100%);box-shadow:inset -18px -24px 40px rgba(4,11,30,.45),0 30px 80px rgba(0,0,0,.45);animation:c-bob 9s ease-in-out infinite alternate}
+  .cine-sphere::before,.cine-sphere::after{content:"";position:absolute;background:rgba(10,30,70,.45)}
+  .cine-sphere::before{left:50%;top:8%;bottom:8%;width:1px}
+  .cine-sphere::after{top:50%;left:8%;right:8%;height:1px}
+  .cine-sphere i{position:absolute;width:9px;height:9px;margin:-4.5px;border-radius:50%;background:#3D7CC4;box-shadow:0 0 10px #74B4DA;left:50%;top:50%;animation:c-orbit 7s linear infinite}
+  .cube{position:absolute;z-index:3;width:var(--s);pointer-events:none;filter:drop-shadow(0 24px 30px rgba(0,0,0,.45));animation:c-bob var(--t,10s) ease-in-out var(--dl,0s) infinite alternate;translate:var(--px,0) var(--py,0);transition:translate .8s var(--ease)}
+  .stage{perspective:1700px;position:relative;z-index:2}
+  .panel3d{position:relative;border-radius:20px;padding:24px 24px 16px;background:linear-gradient(180deg,rgba(24,46,92,.72),rgba(8,20,48,.85));border:1px solid rgba(116,180,218,.22);box-shadow:0 40px 90px rgba(0,0,0,.55),inset 0 1px 0 rgba(255,255,255,.08);transform:rotateX(var(--rx,12deg)) rotateY(var(--ry,-7deg));transform-origin:50% 60%;transition:transform .7s var(--ease);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+  .panel3d.flat{transform:none}
+  .p-top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap;margin-bottom:12px}
+  .legend{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;line-height:20px;color:#B8C8E0}
+  .legend span{display:inline-flex;align-items:center;gap:8px}
+  .legend b{width:18px;height:3px;border-radius:2px;background:#74B4DA;box-shadow:0 0 8px #74B4DA}
+  .legend b.w{background:#fff;box-shadow:0 0 8px rgba(255,255,255,.8)}
+  .chips{display:flex;gap:8px;flex-wrap:wrap}
+  .cine .chips{background:none;border:0;padding:0}
+  .kchip{background:rgba(4,11,30,.55);border:1px solid rgba(116,180,218,.2);border-radius:12px;padding:6px 12px;min-width:96px}
+  .kchip small{display:block;font-size:12px;line-height:16px;color:#9FB2CF}
+  .kchip strong{font:700 18px/24px Outfit,Arial,sans-serif;white-space:nowrap;font-variant-numeric:tabular-nums}
+  .kchip .up{color:#74B4DA}.kchip .dn{color:#F2A7A7}
+  .cfig{position:relative;height:380px;direction:ltr;cursor:crosshair;touch-action:pan-y}
+  .cfig svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+  .cfig .ln{fill:none;stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round}
+  .cfig.pre .ln{stroke-dasharray:1;stroke-dashoffset:1}
+  .cfig.on .ln{animation:c-draw 2.2s cubic-bezier(.33,1,.68,1) forwards}
+  .cfig.on .ln.t{animation-delay:.25s}
+  .cfig.pre .area{opacity:0}
+  .cfig .area{transition:opacity 1.2s ease 1.4s}
+  .cfig.on .area{opacity:1}
+  .tag{font:600 13px/1 Outfit,Arial,sans-serif;fill:#fff}
+  .src-note{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:8px;font-size:12px;line-height:16px;color:#7F93B5}
+  @keyframes c-draw{to{stroke-dashoffset:0}}
+  @keyframes c-bob{to{transform:translateY(-22px) rotate(var(--rot,0deg))}}
+  @keyframes c-orbit{from{transform:rotate(0) translateX(38px) rotate(0)}to{transform:rotate(360deg) translateX(38px) rotate(-360deg)}}
+  @media (max-width:860px){.cine-head{grid-template-columns:1fr;gap:16px}.cine-sphere{right:-40px;top:auto;bottom:40px;opacity:.6}.cube.hide-sm{display:none}}
+  @media (max-width:640px){.cine-sphere{display:none}.cine{padding:72px 0 80px}.cfig{height:260px}.panel3d{padding:16px 12px 12px;--rx:6deg;--ry:0deg}.kchip{min-width:0;padding:4px 8px}.kchip strong{font-size:15px}}
+  @media (prefers-reduced-motion:reduce){.cine-sphere,.cine-sphere i,.cube{animation:none}.cfig .ln{animation:none!important;stroke-dashoffset:0!important}.cfig .area{opacity:1!important;transition:none}.panel3d{transition:none}}
+  [dir=rtl] .cine-title{font-family:'IBM Plex Sans Arabic',Outfit,Arial,sans-serif;letter-spacing:0;line-height:1.2}
+
+  /* Intro animée du logo (une fois par session ; ?intro pour la rejouer) */
+  #intro{position:fixed;inset:0;z-index:100;display:grid;place-items:center;direction:ltr;cursor:pointer;background:radial-gradient(ellipse 70% 60% at 50% 45%,#17458F 0%,#0B2459 55%,#061634 100%);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+  #intro.out{opacity:0;transform:translateY(-24px);pointer-events:none}
+  #intro .grp{display:flex;align-items:center;gap:clamp(16px,3vw,40px);transform:translateX(var(--shift,0px))}
+  #intro.go .grp{animation:i-slide .75s cubic-bezier(.65,0,.35,1) 2.2s both}
+  #intro svg{height:clamp(96px,17vw,168px);width:auto;overflow:visible;flex:none}
+  #intro .ln{fill:none;stroke:#9CD0F0;stroke-width:1.6;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;filter:drop-shadow(0 0 3px rgba(156,208,240,.9))}
+  #intro.go .ln{animation:i-draw .95s cubic-bezier(.33,1,.68,1) var(--d) both,i-gone .45s ease 1.6s forwards}
+  #intro .fl{opacity:0}
+  #intro.go .fl{animation:i-show .55s ease var(--f) forwards}
+  #intro .sh{opacity:0}
+  #intro.go .sh{animation:i-shine .75s cubic-bezier(.65,0,.35,1) 1.85s both}
+  #intro .wm{display:flex;font:700 clamp(56px,10vw,124px)/1 Outfit,Arial,sans-serif;color:#fff;letter-spacing:-.01em;padding-bottom:.08em}
+  #intro .wm span{display:inline-block;opacity:0;transform:translateY(.45em)}
+  #intro .wm .c{color:#74B4DA}
+  #intro.go .wm span{animation:i-up .55s cubic-bezier(.34,1.56,.64,1) var(--l) forwards}
+  @keyframes i-slide{from{transform:translateX(var(--shift,0px))}to{transform:none}}
+  @keyframes i-draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+  @keyframes i-gone{to{opacity:0}}
+  @keyframes i-show{to{opacity:1}}
+  @keyframes i-up{to{opacity:1;transform:none}}
+  @keyframes i-shine{0%{opacity:1;transform:translateX(-70px) skewX(-20deg)}100%{opacity:1;transform:translateX(190px) skewX(-20deg)}}
+</style>
+</head>
+<body>
+<div id="intro" aria-hidden="true">
+  <div class="grp">
+    <svg viewBox="-2 -2 124 171">
+      <defs>
+        <clipPath id="i-clip"><polygon points="20,0 70,0 52,40 0,40"/><polygon points="0,44 50,44 72,84 50,124 0,124 22,84"/><polygon points="0,128 50,128 70,167 20,167"/><polygon points="74,0 120,84 74,167 56,130 78,84 56,40"/></clipPath>
+        <linearGradient id="i-shg" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".45"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+      </defs>
+      <polygon class="fl" style="--f:1.25s" fill="#3C7DC4" points="74,0 120,84 74,167 56,130 78,84 56,40"/>
+      <polygon class="fl" style="--f:1.35s" fill="#C9E3F4" points="20,0 70,0 52,40 0,40"/>
+      <polygon class="fl" style="--f:1.45s" fill="#74B4DA" points="0,44 50,44 72,84 50,124 0,124 22,84"/>
+      <polygon class="fl" style="--f:1.55s" fill="#245C9E" points="0,128 50,128 70,167 20,167"/>
+      <g clip-path="url(#i-clip)"><rect class="sh" x="0" y="-20" width="44" height="210" fill="url(#i-shg)"/></g>
+      <polygon class="ln" style="--d:.15s" pathLength="1" points="74,0 120,84 74,167 56,130 78,84 56,40"/>
+      <polygon class="ln" style="--d:.3s" pathLength="1" points="20,0 70,0 52,40 0,40"/>
+      <polygon class="ln" style="--d:.45s" pathLength="1" points="0,44 50,44 72,84 50,124 0,124 22,84"/>
+      <polygon class="ln" style="--d:.6s" pathLength="1" points="0,128 50,128 70,167 20,167"/>
+    </svg>
+    <div class="wm"><span style="--l:2.55s">d</span><span style="--l:2.62s">a</span><span style="--l:2.69s">t</span><span style="--l:2.76s">a</span><span class="c" style="--l:2.83s">ï</span><span class="c" style="--l:2.9s">a</span></div>
+  </div>
+</div>
+<script>
+{
+  const tpl = document.getElementById('intro').cloneNode(true), root = document.documentElement;
+  const wanted = () => /intro/.test(location.search + location.hash);
+  let seen = false;
+  try { seen = sessionStorage.getItem('dataia-intro') === '1'; sessionStorage.setItem('dataia-intro', '1'); } catch (e) {}
+  const play = () => {
+    let el = document.getElementById('intro');
+    if (el) el.remove();
+    el = tpl.cloneNode(true); document.body.prepend(el);
+    root.style.overflow = 'hidden';
+    let done = false;
+    const end = () => {
+      if (done) return; done = true; el.classList.add('out'); root.style.overflow = '';
+      removeEventListener('keydown', end); removeEventListener('wheel', end); removeEventListener('touchmove', end);
+      setTimeout(() => el.remove(), 750);
+    };
+    const start = () => {
+      const g = el.querySelector('.grp'), wm = el.querySelector('.wm');
+      el.style.setProperty('--shift', (wm.offsetWidth + (parseFloat(getComputedStyle(g).columnGap) || 0)) / 2 + 'px');
+      el.classList.add('go'); setTimeout(end, 4000);
+    };
+    Promise.race([document.fonts ? document.fonts.ready : Promise.resolve(), new Promise(r => setTimeout(r, 800))]).then(start);
+    el.addEventListener('click', end);
+    setTimeout(() => ['keydown', 'wheel', 'touchmove'].forEach(t => addEventListener(t, end, { passive: true })), 300);
+  };
+  // Rejouer : lien avec #intro (même si les animations sont réduites dans les réglages)
+  if (wanted() || (!seen && !matchMedia('(prefers-reduced-motion: reduce)').matches)) play();
+  else document.getElementById('intro').remove();
+  addEventListener('hashchange', () => { if (wanted()) play(); });
+}
+</script>
+
+<a class="skip" href="#contenu">انتقل إلى المحتوى</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="symbole" viewBox="-2 -2 124 171">
+      <polygon fill="#74B4DA" points="20,0 70,0 52,40 0,40"/>
+      <polygon fill="#3D7CC4" points="0,44 50,44 72,84 50,124 0,124 22,84"/>
+      <polygon fill="#0B2459" points="0,128 50,128 70,167 20,167"/>
+      <polygon fill="#10367D" points="74,0 120,84 74,167 56,130 78,84 56,40"/>
+    </symbol>
+  </defs>
+</svg>
+
+<header class="nav" id="nav">
+  <a class="logo" href="#top" aria-label="Dataïa، العودة إلى الأعلى">
+    <svg viewBox="-2 -2 124 171" aria-hidden="true"><use href="#symbole"/></svg>
+    <span class="logo-word">dataïa</span>
+  </a>
+  <nav aria-label="التنقل الرئيسي">
+    <ul>
+      <li><a href="#benefices">الفوائد</a></li>
+      <li><a href="#methode">الطريقة</a></li>
+      <li><a href="#offre">العرض</a></li>
+      <li><a href="#faq">الأسئلة</a></li>
+    </ul>
+  </nav>
+  <a class="btn btn-bleu btn-sm" href="#contact">احجز تشخيصي</a>
+  <div class="langs" role="navigation" aria-label="اللغة"><a href="index.html" hreflang="fr" lang="fr" title="Français" data-lang="fr">FR</a><a href="en.html" hreflang="en" lang="en" title="English" data-lang="en">EN</a><a href="ar.html" hreflang="ar" lang="ar" title="العربية" data-lang="ar" aria-current="page">ع</a></div>
+  <button class="toggle" id="toggle" aria-label="فتح القائمة" aria-expanded="false" aria-controls="panel"><span></span><span></span><span></span></button>
+</header>
+<div class="panel" id="panel" aria-hidden="true">
+  <a href="#benefices">الفوائد</a>
+  <a href="#methode">الطريقة</a>
+  <a href="#offre">العرض</a>
+  <a href="#faq">الأسئلة</a>
+  <a class="btn btn-bleu" href="#contact">احجز تشخيصي المجاني</a>
+  <div class="langs panel-langs" role="navigation" aria-label="اللغة"><a href="index.html" hreflang="fr" lang="fr" title="Français" data-lang="fr">FR</a><a href="en.html" hreflang="en" lang="en" title="English" data-lang="en">EN</a><a href="ar.html" hreflang="ar" lang="ar" title="العربية" data-lang="ar" aria-current="page">ع</a></div>
+</div>
+
+<main id="contenu">
+  <!-- HERO -->
+  <section class="hero" id="top" aria-labelledby="h-hero">
+    <div class="facette" style="right:-60px;top:72px"></div>
+    <div class="fx" aria-hidden="true">
+      <div class="fx-grid"></div>
+      <div class="fx-glow g1"></div><div class="fx-glow g2"></div>
+      <span class="fx-f" style="--w:180px;--t:9s;right:6%;top:18%"></span>
+      <span class="fx-f dk" style="--w:120px;--t:11s;--dl:-3s;right:30%;top:9%;--x:14px"></span>
+      <span class="fx-f hide-sm" style="--w:90px;--t:8s;--dl:-5s;left:44%;bottom:14%"></span>
+      <span class="fx-f dk hide-sm" style="--w:220px;--t:13s;--dl:-2s;left:-70px;top:56%;--x:-10px"></span>
+      <span class="fx-f hide-sm" style="--w:60px;--t:7s;--dl:-1s;left:38%;top:16%"></span>
+      <span class="fx-f dk" style="--w:150px;--t:12s;--dl:-6s;right:-50px;bottom:8%"></span>
+      <svg class="fx-lines" viewBox="0 0 1440 300" preserveAspectRatio="none">
+        <polyline pathLength="1" points="0,250 120,232 240,240 360,198 480,210 600,160 720,176 840,128 960,140 1080,92 1200,104 1320,60 1440,48"/>
+        <polyline class="b" pathLength="1" style="--dl:-4.5s" points="0,280 140,270 280,262 420,270 560,240 700,248 840,214 980,224 1120,190 1260,196 1440,160"/>
+      </svg>
+      <span class="fx-dot" style="left:58%;top:26%"></span>
+      <span class="fx-dot" style="--dl:-1.5s;left:83%;top:62%"></span>
+      <span class="fx-dot hide-sm" style="--dl:-3s;left:12%;top:20%"></span>
+      <span class="fx-dot hide-sm" style="--dl:-2.2s;left:47%;top:78%"></span>
+    </div>
+    <div class="wrap">
+      <div>
+        <h1 class="heading-1" id="h-hero">أرقامك،<br>أخيرًا واضحة.</h1>
+        <p class="sub body-big">المبيعات والمخزون والديون غير المسددة في لوحة قيادة واحدة تُحدَّث كل شهر. للمؤسسات التونسية التي تريد قيادة نشاطها دون توظيف محلل.</p>
+        <div class="ctas">
+          <a class="btn btn-ciel" href="#contact">احجز تشخيصي المجاني <i class="ph ph-arrow-right" aria-hidden="true"></i></a>
+          <a class="lien" href="#preuve">شاهد مثالًا</a>
+        </div>
+        <div class="proof caption-1">
+          <span><i class="ph ph-clock" aria-hidden="true"></i>45 دقيقة، مجانًا</span>
+          <span><i class="ph ph-lock-simple" aria-hidden="true"></i>سرية موقّعة</span>
+          <span><i class="ph ph-tag" aria-hidden="true"></i>أسعار ثابتة ومعلنة</span>
+        </div>
+      </div>
+      <div class="demo" role="img" aria-label="معاينة للوحة قيادة Dataïa: مبيعات الشهر والهامش والديون غير المسددة، والمبيعات خلال الأشهر الستة الأخيرة">
+        <div class="demo-top caption-2"><span>[العميل] · المراجعة الشهرية</span><span>[الشهر]</span></div>
+        <div class="kpis">
+          <div class="kpi"><span class="caption-5">المبيعات</span><span class="num">[المبلغ]</span></div>
+          <div class="kpi"><span class="caption-5">الهامش</span><span class="num">[النسبة] %</span></div>
+          <div class="kpi on"><span class="caption-5">غير المسدد</span><span class="num">[المبلغ]</span></div>
+        </div>
+        <div class="chart">
+          <div style="height:45%"></div><div style="height:61%"></div><div style="height:53%"></div>
+          <div style="height:68%"></div><div style="height:63%"></div><div class="now" style="height:92%"></div>
+        </div>
+        <div class="chart-x caption-5"><span>يونيو</span><span>يوليو</span><span>أغسطس</span><span>سبتمبر</span><span>أكتوبر</span><span>نوفمبر</span></div>
+        <div class="src caption-5">مثال للأسلوب · المبيعات الشهرية بالدينار</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BÉNÉFICES (problème → solution) -->
+  <!-- POULS : courbe cinématique -->
+  <section class="cine" id="pouls" aria-labelledby="h-pouls" data-months="جانفي|فيفري|مارس|أفريل|ماي|جوان|جويلية|أوت|سبتمبر|أكتوبر|نوفمبر|ديسمبر" data-sales="128,121,134,142,138,131,126,129,147,156,151,172" data-target="120,124,128,132,136,140,140,138,142,148,154,160" data-gap="الفارق" data-unit="ألف د.ت">
+    <div class="cine-bg" aria-hidden="true">
+      <div class="cine-grid"></div>
+      <svg class="cine-tubes" viewBox="0 0 600 900" preserveAspectRatio="none"><path d="M120 0 L560 760 Q590 812 600 830"/><path d="M150 0 L580 742"/><path d="M60 0 L500 760 Q530 812 560 900"/><path d="M90 0 L530 760"/><path d="M0 40 L420 780 Q450 830 470 900"/><path d="M30 0 L450 740"/></svg>
+    </div>
+    <div class="cine-sphere" aria-hidden="true"><i></i></div>
+    <div class="cubes" aria-hidden="true">
+      <svg class="cube hide-sm" style="--s:92px;left:-28px;top:38%;--t:11s;--dl:-2s;--rot:-6deg" viewBox="0 0 100 115" aria-hidden="true"><polygon points="50,0 100,28 50,56 0,28" fill="#C9E3F4"/><polygon points="0,28 50,56 50,115 0,87" fill="#74B4DA"/><polygon points="100,28 50,56 50,115 100,87" fill="#3D7CC4"/></svg>
+      <svg class="cube hide-sm" style="--s:54px;right:7%;top:120px;--t:9s;--dl:-4s;--rot:8deg" viewBox="0 0 100 115" aria-hidden="true"><polygon points="50,0 100,28 50,56 0,28" fill="#B8C2D1"/><polygon points="0,28 50,56 50,115 0,87" fill="#6F86AE"/><polygon points="100,28 50,56 50,115 100,87" fill="#3F5277"/></svg>
+      <svg class="cube hide-sm" style="--s:130px;right:-40px;bottom:60px;--t:13s;--dl:-1s;--rot:5deg" viewBox="0 0 100 115" aria-hidden="true"><polygon points="50,0 100,28 50,56 0,28" fill="#9FB2CF"/><polygon points="0,28 50,56 50,115 0,87" fill="#3D7CC4"/><polygon points="100,28 50,56 50,115 100,87" fill="#10367D"/></svg>
+      <svg class="cube hide-sm" style="--s:38px;left:44%;bottom:34px;--t:8s;--dl:-6s;--rot:-10deg" viewBox="0 0 100 115" aria-hidden="true"><polygon points="50,0 100,28 50,56 0,28" fill="#DCE6F3"/><polygon points="0,28 50,56 50,115 0,87" fill="#74B4DA"/><polygon points="100,28 50,56 50,115 100,87" fill="#245C9E"/></svg>
+      <svg class="cube hide-sm" style="--s:70px;left:30%;top:70px;--t:12s;--dl:-3s;--rot:7deg" viewBox="0 0 100 115" aria-hidden="true"><polygon points="50,0 100,28 50,56 0,28" fill="#74B4DA"/><polygon points="0,28 50,56 50,115 0,87" fill="#245C9E"/><polygon points="100,28 50,56 50,115 100,87" fill="#0B2459"/></svg>
+    </div>
+    <div class="wrap">
+      <div class="cine-head rise">
+        <h2 class="cine-title" id="h-pouls">نبض<br><em>مؤسستك</em></h2>
+        <p class="body-big">مبيعاتك الفعلية مقارنة بهدفك، شهرًا بعد شهر. مرّر المؤشر على المنحنى: لكل فارق رقم، مع شرحه في مراجعتك الشهرية.</p>
+      </div>
+      <div class="stage">
+        <div class="panel3d" id="panel3d">
+          <div class="p-top">
+            <div class="legend"><span><b></b>المبيعات</span><span><b class="w"></b>الهدف</span></div>
+            <div class="chips" aria-live="polite">
+              <div class="kchip"><small id="k-m">&nbsp;</small><strong id="k-s">–</strong></div>
+              <div class="kchip"><small>الهدف</small><strong id="k-t">–</strong></div>
+              <div class="kchip"><small>الفارق</small><strong id="k-g">–</strong></div>
+            </div>
+          </div>
+          <div class="cfig pre" id="cfig" role="img" aria-label="مثال منحنى: المبيعات الشهرية مقارنة بالهدف على اثني عشر شهرًا"><svg id="csvg"></svg></div>
+          <div class="src-note"><span>بيانات توضيحية · المبيعات الشهرية بآلاف الدنانير</span><span>مرّر المؤشر أو المس المنحنى</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="benefices" aria-labelledby="h-benef">
+    <div class="wrap">
+      <div class="head rise">
+        <h2 class="heading-2" id="h-benef">الأسئلة التي تطرحها على نفسك، بجوابها كل شهر</h2>
+        <div class="bars"><span></span><span></span></div>
+        <p class="body-3 body-big">أرقامك موجودة أصلًا، في برنامج الإدارة أو ملف Excel أو دفتر. نجمعها ونجعلها مقروءة في خمس دقائق، على الهاتف أو الحاسوب.</p>
+      </div>
+      <div class="benefs">
+        <article class="benef rise">
+          <div class="ico"><i class="ph ph-hand-coins" aria-hidden="true"></i></div>
+          <h3 class="title-1">ديون غير مسددة تحت السيطرة</h3>
+          <p class="body-3">من يدين لك بماذا، ومنذ متى، وأي عميل تتصل به أولًا.</p>
+        </article>
+        <article class="benef rise">
+          <div class="ico"><i class="ph ph-package" aria-hidden="true"></i></div>
+          <h3 class="title-1">المخزون الراكد، واضح أخيرًا</h3>
+          <p class="body-3">السلع التي لم تعد تُباع وتجمّد خزينتك، مرصودة كل شهر.</p>
+        </article>
+        <article class="benef rise">
+          <div class="ico"><i class="ph ph-chart-bar" aria-hidden="true"></i></div>
+          <h3 class="title-1">الهامش الحقيقي لكل منتج</h3>
+          <p class="body-3">حسب المنتج والعميل، لتعرف ما يربح فعلًا، لا فقط ما يُباع.</p>
+        </article>
+        <article class="benef rise">
+          <div class="ico"><i class="ph ph-calendar-check" aria-hidden="true"></i></div>
+          <h3 class="title-1">نقطة واضحة في بداية كل شهر</h3>
+          <p class="body-3">بدل انتظار الموازنة السنوية لفهم ما حدث خلال العام.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SLOGAN RÉVÉLÉ -->
+  <section class="band alt" aria-label="وعدنا">
+    <div class="wrap">
+      <p class="reveal heading-1" id="reveal">لا نقرر مكانك. نُريك بوضوح أين أنت، لكي تختار إلى أين تذهب.</p>
+    </div>
+  </section>
+
+  <!-- COMMENT ÇA MARCHE -->
+  <section class="band" id="methode" aria-labelledby="h-meth">
+    <div class="wrap">
+      <div class="head rise">
+        <h2 class="heading-2" id="h-meth">ثلاث مراحل، دون تغيير أدواتك</h2>
+        <div class="bars"><span></span><span></span></div>
+      </div>
+      <div class="steps">
+        <article class="step rise">
+          <div class="n">1</div>
+          <h3 class="title-1">التشخيص</h3>
+          <p class="body-3">لقاء لمدة 45 دقيقة. تُحضر ملفًا مستخرجًا من برنامجك أو ملف Excel. نُريك ما يقوله فعلًا، والمؤشرات الخمسة التي يجب متابعتها.</p>
+          <span class="tag caption-1">مجاني</span>
+        </article>
+        <article class="step rise">
+          <div class="n">2</div>
+          <h3 class="title-1">اللوحة</h3>
+          <p class="body-3">نربط بياناتك، ننظفها ونبني صفحات واضحة. ثم نُريك كيف تقرؤها.</p>
+          <span class="tag caption-1">التسليم خلال <span class="ph">[المدة]</span></span>
+        </article>
+        <article class="step rise">
+          <div class="n">3</div>
+          <h3 class="title-1">المتابعة</h3>
+          <p class="body-3">في بداية كل شهر: تحديث، مراقبة الأرقام وتحسينات صغيرة. لوحتك لا تبقى جامدة أبدًا.</p>
+          <span class="tag caption-1">كل شهر</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PREUVE -->
+  <section class="band alt" id="preuve" aria-labelledby="h-preuve">
+    <div class="wrap">
+      <div class="head rise">
+        <h2 class="heading-2" id="h-preuve">نفس البيانات. واضحة أخيرًا.</h2>
+        <div class="bars"><span></span><span></span></div>
+        <p class="body-3 body-big">عنوان كل صفحة يقول الخلاصة. ثلاثة أرقام رئيسية في الأعلى، والمصدر والتاريخ ظاهران دائمًا.</p>
+      </div>
+      <div class="proofgrid">
+        <div class="ba rise">
+          <div class="caption-1">قبل · ملف Excel الشهري</div>
+          <div class="xl" aria-hidden="true">
+            <div></div><div></div><div></div><div></div><div></div>
+            <div></div><div></div><div></div><div></div><div></div>
+            <div></div><div></div><div></div><div></div><div></div>
+            <div></div><div></div><div></div><div></div><div></div>
+            <div></div><div></div><div></div><div></div><div></div>
+          </div>
+          <div class="caption-1" style="margin:24px 0 16px">بعد · لوحة قيادة Dataïa</div>
+          <div class="heading-5" style="margin-bottom:16px">[العنوان يقول الخلاصة]</div>
+          <div class="kpis">
+            <div class="kpi"><span class="caption-5">رقم المعاملات</span><span class="num">[المبلغ]</span><span class="caption-5">[± %] مقارنة بالشهر الماضي</span></div>
+            <div class="kpi"><span class="caption-5">الهامش الخام</span><span class="num">[النسبة] %</span><span class="caption-5">[± نقاط] مقارنة بالشهر الماضي</span></div>
+            <div class="kpi on"><span class="caption-5">غير مستخلص لأكثر من 60 يومًا</span><span class="num">[المبلغ]</span><span class="caption-5">يُعالَج أولًا</span></div>
+          </div>
+          <div class="src caption-5">المصدر: [برنامج العميل]، مستخرج بتاريخ [التاريخ]</div>
+        </div>
+        <div class="cas rise">
+          <i class="ph ph-quotes" style="font-size:32px;color:var(--ciel)" aria-hidden="true"></i>
+          <p class="quote">[شهادة عميل، بموافقته: ما يراه اليوم ولم يكن يراه من قبل.]</p>
+          <div>
+            <div class="body-1">[الاسم واللقب]</div>
+            <div class="caption-2">[الوظيفة] · [القطاع، المدينة]</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OFFRE -->
+  <section class="band" id="offre" aria-labelledby="h-offre">
+    <div class="wrap">
+      <div class="head rise">
+        <h2 class="heading-2" id="h-offre">أربع خدمات، وأسعار معلنة قبل البدء</h2>
+        <div class="bars"><span></span><span></span></div>
+      </div>
+      <div class="cards">
+        <article class="card rise">
+          <div class="caption-5">الفهم</div>
+          <h3 class="title-1">Dataïa التشخيص</h3>
+          <p class="body-3">لقاء لنرى ما يمكن أن تقوله بياناتك، و5 مؤشرات للمتابعة.</p>
+          <div class="prix">مجاني</div>
+        </article>
+        <article class="card rise">
+          <div class="caption-5">البناء</div>
+          <h3 class="title-1">Dataïa لوحة القيادة</h3>
+          <p class="body-3">الربط ببياناتك، التنظيف، صفحات واضحة والتدريب على الاستعمال.</p>
+          <div class="prix">ابتداءً من <span class="ph">[السعر]</span> د.ت</div>
+        </article>
+        <article class="card mise rise">
+          <div class="caption-5">القيادة</div>
+          <h3 class="title-1">Dataïa المتابعة</h3>
+          <p class="body-3">تحديث ومراقبة وتحسينات كل شهر. في صيغة القيادة: لقاء وتعليق مكتوب.</p>
+          <div class="prix"><span class="ph" style="background:rgba(255,255,255,.15)">[السعر]</span> د.ت / شهر</div>
+        </article>
+        <article class="card rise">
+          <div class="caption-5">الاستقلالية</div>
+          <h3 class="title-1">Dataïa التدريب</h3>
+          <p class="body-3">Excel وPower BI لفريقك، في مقركم أو ضمن مجموعة صغيرة.</p>
+          <div class="prix"><span class="ph">[السعر]</span> د.ت / يوم</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="band alt" id="faq" aria-labelledby="h-faq">
+    <div class="wrap">
+      <div class="head rise">
+        <h2 class="heading-2" id="h-faq">أسئلتك قبل البدء</h2>
+        <div class="bars"><span></span><span></span></div>
+      </div>
+      <div class="faq rise">
+        <details><summary>بياناتي غير مرتبة. هل يمكنكم العمل بها رغم ذلك؟<i class="ph ph-plus" aria-hidden="true"></i></summary><p class="body-3">نعم. التنظيف جزء من العمل، بل هو أول ما نبدأ به. وإذا كانت هناك معلومة ناقصة، نخبرك بذلك بوضوح.</p></details>
+        <details><summary>هل تبقى أرقامي سرية؟<i class="ph ph-plus" aria-hidden="true"></i></summary><p class="body-3">نعم. نوقّع اتفاقية سرية منذ اللقاء الأول، قبل أن تشارك أي معلومة.</p></details>
+        <details><summary>كم تكلف لوحة القيادة؟<i class="ph ph-plus" aria-hidden="true"></i></summary><p class="body-3">التشخيص مجاني. بعد ذلك، أسعارنا ثابتة ومعلنة قبل البدء: اللوحة ابتداءً من <span class="ph">[السعر]</span> د.ت، ثم المتابعة بـ <span class="ph">[السعر]</span> د.ت شهريًا.</p></details>
+        <details><summary>ليس لديّ Power BI. هل يجب شراؤه؟<i class="ph ph-plus" aria-hidden="true"></i></summary><p class="body-3">Power BI مجرد أداة. خلال التشخيص، نبحث معك عن أبسط طريقة للاطلاع على لوحة القيادة. <span class="ph">[يُحدَّد حسب رخصك]</span></p></details>
+        <details><summary>هل يجب أن أغيّر برنامجي؟<i class="ph ph-plus" aria-hidden="true"></i></summary><p class="body-3">لا. ننطلق مما تستعمله حاليًا: برنامج الإدارة، ملفات Excel، مستخرجات المحاسبة. لا يتغير شيء في عاداتك.</p></details>
+        <details><summary>متى تكون لوحتي جاهزة؟<i class="ph ph-plus" aria-hidden="true"></i></summary><p class="body-3">احسب <span class="ph">[المدة]</span> بعد التشخيص، حسب حالة بياناتك. نعطيك تاريخًا دقيقًا قبل البدء.</p></details>
+        <details><summary>ما مدة الالتزام؟<i class="ph ph-plus" aria-hidden="true"></i></summary><p class="body-3"><span class="ph">[مدة وشروط الالتزام بالمتابعة الشهرية]</span></p></details>
+        <details><summary>هل تأتون إلى مقرنا؟<i class="ph ph-plus" aria-hidden="true"></i></summary><p class="body-3">Oui, nous nous déplaçons à Ariana, Ben Arous et alentours. Nous parlons français, tunisien et anglais, et nous répondons vite.</p></details>
+        <details><summary>وإذا أراد فريقي أن يصبح مستقلًا؟<i class="ph ph-plus" aria-hidden="true"></i></summary><p class="body-3">هذا دور Dataïa التدريب: Excel وPower BI لفريقك، في مقركم أو ضمن مجموعة صغيرة.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA FINAL -->
+  <section class="band" id="contact" aria-labelledby="h-cta">
+    <div class="wrap">
+      <div class="cta rise">
+        <div class="facette" style="left:-60px;bottom:-40px"></div>
+        <div class="fx" aria-hidden="true">
+          <div class="fx-grid"></div>
+          <div class="fx-glow g1"></div>
+          <span class="fx-f hide-sm" style="--w:140px;--t:10s;right:4%;top:-20px"></span>
+          <span class="fx-f dk" style="--w:100px;--t:12s;--dl:-4s;left:42%;bottom:-24px"></span>
+          <span class="fx-dot" style="left:46%;top:18%"></span>
+        </div>
+        <div>
+          <h2 class="heading-2" id="h-cta">احجز تشخيصك المجاني لمدة 45 دقيقة</h2>
+          <p class="body-big">أحضر ملفًا مستخرجًا من برنامجك أو ملف Excel. تخرج بما يقوله فعلًا، وبالمؤشرات الخمسة التي يجب متابعتها كل شهر. دون أي التزام من جهتك.</p>
+          <div class="proof caption-1">
+            <span><i class="ph ph-lock-simple" aria-hidden="true"></i>سرية موقّعة</span>
+            <span><i class="ph ph-map-pin" aria-hidden="true"></i>أريانة · بن عروس</span>
+          </div>
+        </div>
+        <form id="form" novalidate>
+          <div class="row">
+            <label id="f-nom">الاسم<input name="nom" autocomplete="name" required><span class="err">أدخل اسمك.</span></label>
+            <label id="f-soc">الشركة<input name="societe" autocomplete="organization" required><span class="err">أدخل اسم شركتك.</span></label>
+          </div>
+          <div class="row">
+            <label id="f-mail">البريد الإلكتروني<input name="email" type="email" autocomplete="email" required><span class="err">بريد إلكتروني غير صالح. مثال: name@company.tn</span></label>
+            <label id="f-tel">الهاتف<input name="tel" type="tel" autocomplete="tel" inputmode="tel"><span class="err"></span></label>
+          </div>
+          <label>نشاطك في جملة واحدة (اختياري)<textarea name="msg" rows="3"></textarea></label>
+          <button class="btn btn-bleu" type="submit">احجز تشخيصي المجاني</button>
+          <div class="ok" id="ok" role="status" aria-live="polite"></div>
+          <div class="direct caption-2">
+            <span><i class="ph ph-envelope-simple" aria-hidden="true"></i>[email]@dataia.tn</span>
+            <span><i class="ph ph-phone" aria-hidden="true"></i>[+216 الهاتف]</span>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="logo" href="#top"><svg viewBox="-2 -2 124 171" style="height:22px" aria-hidden="true"><use href="#symbole"/></svg><span class="logo-word" style="font-size:20px">dataïa</span></a>
+    <nav aria-label="روابط قانونية" class="caption-2">
+      <a href="#mentions" id="lien-mentions">البيانات القانونية</a>
+      <a href="#mentions" id="lien-confid">السرية</a>
+      <span>© 2026 Dataïa</span>
+    </nav>
+  </div>
+  <div class="wrap">
+    <details id="mentions">
+      <summary class="caption-1">البيانات القانونية والسرية<i class="ph ph-plus" aria-hidden="true"></i></summary>
+      <p class="caption-2">الناشر: <span class="ph">[الاسم التجاري]</span>, <span class="ph">[العنوان]</span>, <span class="ph">[المعرّف الجبائي / RNE]</span>. الاستضافة: GitHub Pages (GitHub, Inc.). المعلومات المرسلة عبر الاستمارة تُستعمل فقط لإعادة الاتصال بك بخصوص التشخيص، ولا تُباع ولا تُنقل إلى أي طرف آخر. لأي طلب: <span class="ph">[email]@dataia.tn</span>.</p>
+    </details>
+  </div>
+</footer>
+
+<button class="bot-btn" id="botBtn" aria-expanded="false" aria-controls="bot"><i class="ph ph-chat-circle-text" aria-hidden="true"></i><span>هل لديك سؤال؟</span></button>
+<section class="bot" id="bot" role="dialog" aria-label="مساعد Dataïa" aria-hidden="true">
+  <div class="bot-head">
+    <div class="av"><svg viewBox="-2 -2 124 171" aria-hidden="true"><use href="#symbole"/></svg></div>
+    <div class="t"><div class="body-1">مساعد Dataïa</div><div class="caption-5">أجوبة عن خدماتنا وأسعارنا وطريقة عملنا</div></div>
+    <button class="bot-x" id="botX" aria-label="إغلاق المساعد"><i class="ph ph-x" aria-hidden="true"></i></button>
+  </div>
+  <div class="bot-log" id="botLog" aria-live="polite"></div>
+  <div class="chips" id="botChips"></div>
+  <form class="bot-form" id="botForm" autocomplete="off">
+    <input id="botIn" placeholder="اكتب سؤالك…" aria-label="سؤالك" maxlength="300">
+    <button type="submit" aria-label="إرسال"><i class="ph ph-paper-plane-right" aria-hidden="true"></i></button>
+  </form>
+  <div class="bot-note caption-5">مساعد آلي. لحالة محددة، احجز التشخيص.</div>
+</section>
+
+<script>
+{
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const LANG = ['fr','en','ar'].includes(document.documentElement.lang) ? document.documentElement.lang : 'fr';
+  const T = s => s[LANG] || s.fr;
+  const UI = {
+    open:{fr:'Ouvrir le menu',en:'Open menu',ar:'فتح القائمة'},
+    close:{fr:'Fermer le menu',en:'Close menu',ar:'إغلاق القائمة'},
+    ready:{fr:"Votre demande est prête dans votre messagerie. Il ne reste qu'à l'envoyer. Si rien ne s'ouvre, écrivez directement à [email]@dataia.tn.",
+           en:"Your request is ready in your email app. All that is left is to send it. If nothing opens, write directly to [email]@dataia.tn.",
+           ar:"طلبك جاهز في بريدك الإلكتروني، لم يبق إلا إرساله. إذا لم يُفتح شيء، راسلنا مباشرة على [email]@dataia.tn."},
+    subject:{fr:'Diagnostic offert · ',en:'Free diagnostic · ',ar:'تشخيص مجاني · '},
+    fields:{fr:['Nom','Société','Email','Téléphone'],en:['Name','Company','Email','Phone'],ar:['الاسم','الشركة','البريد الإلكتروني','الهاتف']},
+    cta:{fr:'Réserver mon diagnostic offert →',en:'Book my free diagnostic →',ar:'احجز تشخيصك المجاني ←'},
+    hello:{fr:"Bonjour, je suis l'assistant Dataïa. Posez votre question, ou choisissez un sujet ci dessous.",
+           en:"Hello, I am the Dataïa assistant. Ask your question, or pick a topic below.",
+           ar:"مرحبًا، أنا مساعد Dataïa. اطرح سؤالك أو اختر موضوعًا من الأسفل."},
+    unknown:{fr:"Je n'ai pas encore la réponse à cette question. Laissez vos coordonnées dans le formulaire, ou écrivez à [email]@dataia.tn : nous vous répondons directement.",
+             en:"I do not have the answer to that question yet. Leave your details in the form, or write to [email]@dataia.tn and we will answer you directly.",
+             ar:"ليس لديّ جواب عن هذا السؤال بعد. اترك بياناتك في الاستمارة، أو راسلنا على [email]@dataia.tn وسنجيبك مباشرة."},
+    reveal:{fr:/(clairement|choisissiez)/,en:/(clearly|choose)/,ar:/(بوضوح|تختار)/}
+  };
+
+  // Menu mobile
+  const nav = document.getElementById('nav'), tog = document.getElementById('toggle'), panel = document.getElementById('panel');
+  const setMenu = open => {
+    nav.classList.toggle('open', open); panel.classList.toggle('on', open);
+    tog.setAttribute('aria-expanded', open); tog.setAttribute('aria-label', T(open ? UI.close : UI.open));
+    panel.setAttribute('aria-hidden', !open);
+    [...panel.querySelectorAll('a')].forEach((a, i) => a.style.transitionDelay = open ? Math.min(i * 60, 400) + 'ms' : '0ms');
+    document.body.style.overflow = open ? 'hidden' : '';
+  };
+  tog.addEventListener('click', () => setMenu(!nav.classList.contains('open')));
+  panel.addEventListener('click', e => { if (e.target.closest('a')) setMenu(false); });
+
+  // Langue mémorisée (confort uniquement)
+  document.querySelectorAll('[data-lang]').forEach(a => a.addEventListener('click', () => { try { localStorage.setItem('dataia-lang', a.dataset.lang); } catch (e) {} }));
+
+  // Apparition au scroll, une seule fois
+  const riseObs = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add('seen'); riseObs.unobserve(e.target); }
+  }), { threshold: .12 });
+  document.querySelectorAll('.rise').forEach((el, i) => { el.style.transitionDelay = (i % 4) * 60 + 'ms'; riseObs.observe(el); });
+
+  // Slogan révélé mot par mot
+  const esc = t => t.replace(/[&<>]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+  const rv = document.getElementById('reveal');
+  rv.innerHTML = rv.textContent.trim().split(/\s+/).map(w => '<span class="w' + (UI.reveal[LANG].test(w) ? ' ciel' : '') + '">' + esc(w) + '</span>').join(' ');
+  const wordObs = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add('on'); wordObs.unobserve(e.target); }
+  }), { rootMargin: '0px 0px -38% 0px' });
+  rv.querySelectorAll('.w').forEach(w => reduce ? w.classList.add('on') : wordObs.observe(w));
+
+  // Lien actif dans la navigation
+  const links = [...document.querySelectorAll('.nav ul a')];
+  const navObs = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) links.forEach(a => a.setAttribute('aria-current', a.getAttribute('href') === '#' + e.target.id));
+  }), { rootMargin: '-45% 0px -50% 0px' });
+  ['benefices','methode','offre','faq'].forEach(id => navObs.observe(document.getElementById(id)));
+
+  document.querySelectorAll('#lien-mentions,#lien-confid').forEach(a => a.addEventListener('click', () => document.getElementById('mentions').open = true));
+
+  // Formulaire
+  const form = document.getElementById('form'), ok = document.getElementById('ok');
+  const rules = [['f-nom', v => v.trim().length > 1], ['f-soc', v => v.trim().length > 1], ['f-mail', v => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.trim())]];
+  rules.forEach(([id]) => document.querySelector('#' + id + ' input').addEventListener('input', () => document.getElementById(id).classList.remove('bad')));
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+    let first = null;
+    rules.forEach(([id, test]) => {
+      const lab = document.getElementById(id), inp = lab.querySelector('input'), good = test(inp.value);
+      lab.classList.toggle('bad', !good); inp.setAttribute('aria-invalid', !good);
+      if (!good && !first) first = inp;
+    });
+    if (first) { first.focus(); ok.classList.remove('on'); return; }
+    const d = new FormData(form), f = T(UI.fields);
+    const body = f[0] + ' : ' + d.get('nom') + '\n' + f[1] + ' : ' + d.get('societe') + '\n' + f[2] + ' : ' + d.get('email') + '\n' + f[3] + ' : ' + (d.get('tel') || '') + '\n\n' + (d.get('msg') || '');
+    ok.textContent = T(UI.ready); ok.classList.add('on');
+    location.href = 'mailto:[email]@dataia.tn?subject=' + encodeURIComponent(T(UI.subject) + d.get('societe')) + '&body=' + encodeURIComponent(body);
+  });
+
+  // ===== Assistant FAQ trilingue (sans serveur) =====
+  // k : mots clés en français, darija, anglais et arabe, reconnus quelle que soit la langue de la page.
+  const KB = [
+    {id:'salut', k:['bonjour','bonsoir','salut','hello','hi','hey','good morning','aslema','ahla','salam','marhba','coucou','مرحبا','السلام','اهلا','أهلا','عسلامة','صباح'],
+     r:{fr:"Bonjour ! Je peux vous expliquer nos services, nos prix, notre méthode ou la confidentialité. Que voulez vous savoir ?",
+        en:"Hello! I can explain our services, prices, method or confidentiality. What would you like to know?",
+        ar:"مرحبًا! يمكنني أن أشرح لك خدماتنا وأسعارنا وطريقة عملنا والسرية. ماذا تريد أن تعرف؟"}},
+    {id:'quoi', k:['dataia','quoi','faites','service','activite','presentation','qui etes','what do you','who are','about','what is','شنوة','ماذا تفعل','من انتم','من أنتم','خدمات','خدمة','تعملون'],
+     r:{fr:"Dataïa rassemble les chiffres de votre PME (logiciel de gestion, Excel, cahier), les nettoie et les met dans un tableau de bord clair, mis à jour chaque mois.\nVous voyez vos ventes, votre stock, vos marges et vos impayés en quelques minutes, sans recruter d'analyste.",
+        en:"Dataïa gathers your SME's numbers (management software, Excel, notebooks), cleans them and puts them in a clear dashboard, updated every month.\nYou see your sales, stock, margins and unpaid invoices in a few minutes, without hiring an analyst.",
+        ar:"تجمع Dataïa أرقام مؤسستك (برنامج الإدارة، Excel، الدفاتر)، تنظفها وتضعها في لوحة قيادة واضحة تُحدَّث كل شهر.\nترى مبيعاتك ومخزونك وهوامشك والديون غير المسددة في دقائق، دون توظيف محلل."}},
+    {id:'prix', k:['prix','tarif','cout','coute','combien','cher','budget','devis','payer','argent','price','pricing','cost','how much','fee','quote','qadeh','9adeh','بقداش','قداش','سعر','أسعار','اسعار','تكلفة','كم','ثمن'],
+     r:{fr:"Le diagnostic de 45 minutes est offert.\nEnsuite, nos prix sont fixes et annoncés avant de commencer :\n• Dataïa Tableau : à partir de [prix] TND\n• Dataïa Suivi : [prix] TND par mois\n• Dataïa Formation : [prix] TND par jour",
+        en:"The 45 minute diagnostic is free.\nAfter that, our prices are fixed and announced before we start:\n• Dataïa Dashboard: from [price] TND\n• Dataïa Follow up: [price] TND per month\n• Dataïa Training: [price] TND per day",
+        ar:"التشخيص لمدة 45 دقيقة مجاني.\nبعد ذلك، أسعارنا ثابتة ومعلنة قبل البدء:\n• Dataïa لوحة القيادة: ابتداءً من [السعر] د.ت\n• Dataïa المتابعة: [السعر] د.ت شهريًا\n• Dataïa التدريب: [السعر] د.ت لليوم"}, cta:true},
+    {id:'diag', k:['diagnostic','gratuit','offert','essai','commencer','demarrer','rdv','rendez','entretien','reserver','free','trial','start','book','meeting','appointment','تشخيص','مجاني','موعد','نبدا','نبدأ','حجز','احجز'],
+     r:{fr:"Le diagnostic est un entretien de 45 minutes, offert. Vous apportez un export de votre logiciel ou un fichier Excel, et vous repartez avec ce qu'il dit déjà et les 5 indicateurs à suivre chaque mois.",
+        en:"The diagnostic is a free 45 minute meeting. You bring an export from your software or an Excel file, and you leave with what it already tells you and the 5 indicators to track each month.",
+        ar:"التشخيص لقاء مجاني لمدة 45 دقيقة. تُحضر ملفًا مستخرجًا من برنامجك أو ملف Excel، وتخرج بما يقوله فعلًا وبالمؤشرات الخمسة التي يجب متابعتها كل شهر."}, cta:true},
+    {id:'confid', k:['confidentiel','confidentialite','secret','securite','nda','partager','montrer','confiance','proteger','confidential','privacy','security','safe','trust','share','سرية','سري','أمان','امان','ثقة','حماية'],
+     r:{fr:"Vos chiffres restent confidentiels : un accord de confidentialité est signé dès le premier entretien, avant que vous ne partagiez la moindre donnée.",
+        en:"Your numbers stay confidential: a non disclosure agreement is signed at the very first meeting, before you share any data.",
+        ar:"أرقامك تبقى سرية: نوقّع اتفاقية سرية منذ اللقاء الأول، قبل أن تشارك أي معلومة."}},
+    {id:'desordre', k:['desordre','nettoyage','nettoyer','erreur','doublon','incomplet','bordel','messy','mess','clean','dirty','errors','duplicate','incomplete','مرتبة','فوضى','بيانات','منظمة','تنظيف','أخطاء','اخطاء','مخلطة'],
+     r:{fr:"Aucun problème : le nettoyage des données fait partie du travail, et c'est même par là que l'on commence. Si une donnée manque, nous vous le disons clairement.",
+        en:"No problem: cleaning the data is part of the job, and it is actually where we start. If some data is missing, we tell you clearly.",
+        ar:"لا مشكلة: تنظيف البيانات جزء من العمل، بل هو أول ما نبدأ به. وإذا كانت هناك معلومة ناقصة، نخبرك بذلك بوضوح."}},
+    {id:'pbi', k:['power bi','powerbi','licence','license','microsoft','acheter','buy','باور','رخصة','نشري','شراء'],
+     r:{fr:"Power BI n'est que l'outil. Lors du diagnostic, nous regardons avec vous la solution la plus simple pour consulter votre tableau de bord. [à préciser selon vos licences]",
+        en:"Power BI is only the tool. During the diagnostic, we look with you at the simplest way to view your dashboard. [to be confirmed depending on your licences]",
+        ar:"Power BI مجرد أداة. خلال التشخيص، نبحث معك عن أبسط طريقة للاطلاع على لوحة القيادة. [يُحدَّد حسب رخصك]"}},
+    {id:'logiciel', k:['logiciel','erp','excel','sage','gestion','changer','compatible','fichier','export','comptable','comptabilite','software','tool','accounting','spreadsheet','change','برنامج','برمجية','ملف','محاسبة','نبدل','تغيير'],
+     r:{fr:"Vous ne changez rien à vos outils. Nous partons de ce que vous utilisez déjà : votre logiciel de gestion, vos fichiers Excel ou vos exports comptables.",
+        en:"You change nothing in your tools. We start from what you already use: your management software, your Excel files or your accounting exports.",
+        ar:"لا تغيّر شيئًا في أدواتك. ننطلق مما تستعمله حاليًا: برنامج الإدارة، ملفات Excel أو مستخرجات المحاسبة."}},
+    {id:'delai', k:['delai','temps','quand','rapide','duree','semaine','pret','combien de temps','how long','when','time','fast','ready','weeks','delivery','قداش من وقت','وقت','متى','مدة','أسبوع','اسبوع','جاهز'],
+     r:{fr:"Comptez [délai] après le diagnostic, selon l'état de vos données. Nous vous donnons une date précise avant de commencer.",
+        en:"Allow [timeframe] after the diagnostic, depending on the state of your data. We give you a precise date before we start.",
+        ar:"احسب [المدة] بعد التشخيص، حسب حالة بياناتك. نعطيك تاريخًا دقيقًا قبل البدء."}},
+    {id:'engage', k:['engagement','engager','contrat','resilier','arreter','annuler','abonnement','commitment','contract','cancel','subscription','stop','التزام','عقد','إلغاء','الغاء','اشتراك'],
+     r:{fr:"[Durée et conditions d'engagement du suivi mensuel]. Le diagnostic, lui, est offert et ne vous engage à rien.",
+        en:"[Length and terms of the monthly follow up commitment]. The diagnostic itself is free and commits you to nothing.",
+        ar:"[مدة وشروط الالتزام بالمتابعة الشهرية]. أما التشخيص فهو مجاني ولا يُلزمك بشيء."}},
+    {id:'suivi', k:['suivi','mensuel','chaque mois','mise a jour','pilotage','monthly','follow','update','every month','متابعة','شهري','كل شهر','تحديث'],
+     r:{fr:"Avec Dataïa Suivi, chaque début de mois : mise à jour du tableau, contrôle des chiffres et petites évolutions. En formule Pilotage, vous avez aussi un entretien et un commentaire écrit.",
+        en:"With Dataïa Follow up, at the start of every month: dashboard update, number checks and small improvements. With the Steering plan, you also get a meeting and a written commentary.",
+        ar:"مع Dataïa المتابعة، في بداية كل شهر: تحديث اللوحة، مراقبة الأرقام وتحسينات صغيرة. وفي صيغة القيادة، تحصل أيضًا على لقاء وتعليق مكتوب."}},
+    {id:'indic', k:['indicateur','kpi','impaye','stock','marge','vente','chiffre affaires','tresorerie','indicator','unpaid','margin','sales','revenue','inventory','cash','مؤشر','مبيعات','مسددة','فواتير','مخزون','هامش','ديون','خزينة','رقم المعاملات'],
+     r:{fr:"Les indicateurs les plus utiles pour une PME : chiffre d'affaires, marge par produit et par client, stock qui ne tourne plus et impayés de plus de 60 jours. Le diagnostic sert à choisir les 5 qui comptent pour vous.",
+        en:"The most useful indicators for an SME: revenue, margin by product and by customer, slow moving stock and invoices unpaid for over 60 days. The diagnostic helps choose the 5 that matter to you.",
+        ar:"أهم المؤشرات لمؤسسة صغيرة أو متوسطة: رقم المعاملات، الهامش حسب المنتج والعميل، المخزون الراكد والديون غير المسددة لأكثر من 60 يومًا. التشخيص يساعد على اختيار الخمسة الأهم بالنسبة إليك."}},
+    {id:'forma', k:['formation','former','apprendre','equipe','autonome','cours','training','train','learn','team','course','تكوين','تدريب','تعليم','نتعلم','فريق','دورة'],
+     r:{fr:"Dataïa Formation : Excel et Power BI pour votre équipe, dans vos locaux ou en petit groupe, pour devenir autonome sur vos chiffres.",
+        en:"Dataïa Training: Excel and Power BI for your team, at your premises or in small groups, so you become independent with your numbers.",
+        ar:"Dataïa التدريب: Excel وPower BI لفريقك، في مقركم أو ضمن مجموعة صغيرة، لتصبحوا مستقلين في التعامل مع أرقامكم."}},
+    {id:'lieu', k:['adresse','deplacez','deplacer','locaux','ariana','ben arous','tunis','region','ville','sfax','sousse','where','location','address','office','visit','city','وين','أين','اين','عنوان','مقر','أريانة','اريانة','بن عروس','تونس','صفاقس','سوسة','تتنقلون'],
+     r:{fr:"Nous sommes à Ariana et Ben Arous, et nous nous déplaçons dans vos locaux dans la région. Pour une autre ville, écrivez nous : nous regardons ensemble.",
+        en:"We are based in Ariana and Ben Arous, and we come to your premises in the region. For another city, write to us and we will look at it together.",
+        ar:"نحن في أريانة وبن عروس، ونتنقل إلى مقركم في المنطقة. لمدينة أخرى، راسلنا وننظر في الأمر معًا."}},
+    {id:'secteur', k:['secteur','distribution','grossiste','distributeur','industrie','commerce','pme','taille','salaries','sector','industry','wholesale','distributor','retail','sme','company size','employees','قطاع','توزيع','تاجر','جملة','صناعة','مؤسسة','شركة صغيرة'],
+     r:{fr:"Nous travaillons surtout avec les PME : grossistes, distributeurs, commerces et petits industriels. Le patron, le responsable commercial et le comptable sont nos interlocuteurs.",
+        en:"We mainly work with SMEs: wholesalers, distributors, shops and small manufacturers. We talk to the owner, the sales manager and the accountant.",
+        ar:"نعمل أساسًا مع المؤسسات الصغرى والمتوسطة: تجار الجملة، الموزعين، المحلات والمصنعين الصغار. نتعامل مع صاحب المؤسسة والمسؤول التجاري والمحاسب."}},
+    {id:'langue', k:['arabe','darija','tunisien','langue','francais','anglais','arabic','english','french','language','عربية','عربي','فرنسية','انجليزية','إنجليزية','لغة','دارجة'],
+     r:{fr:"Nous parlons français, tunisien et anglais. Nos tableaux de bord et documents sont en français, et ce site existe aussi en arabe et en anglais.",
+        en:"We speak French, Tunisian Arabic and English. Our dashboards and documents are in French, and this site is also available in Arabic and English.",
+        ar:"نتحدث العربية والفرنسية والإنجليزية. لوحات القيادة والوثائق بالفرنسية، وهذا الموقع متوفر أيضًا بالعربية والإنجليزية."}},
+    {id:'tel', k:['telephone','mobile','smartphone','portable','consulter','phone','tablet','الهاتف','هاتف','جوال','بورطابل','تليفون'],
+     r:{fr:"Oui, votre tableau de bord se consulte sur téléphone comme sur ordinateur.",
+        en:"Yes, your dashboard works on your phone as well as on a computer.",
+        ar:"نعم، يمكنك الاطلاع على لوحة القيادة من الهاتف أو الحاسوب."}},
+    {id:'contact', k:['contact','contacter','appeler','email','mail','joindre','numero','whatsapp','parler','humain','call','reach','talk','human','number','اتصال','نتصل','رقم','بريد','واتساب','نحكي','تواصل'],
+     r:{fr:"Vous pouvez nous écrire à [email]@dataia.tn, appeler le [+216 téléphone], ou laisser vos coordonnées dans le formulaire : nous vous recontactons.",
+        en:"You can write to [email]@dataia.tn, call [+216 phone], or leave your details in the form and we will get back to you.",
+        ar:"يمكنك مراسلتنا على [email]@dataia.tn، أو الاتصال على [+216 الهاتف]، أو ترك بياناتك في الاستمارة وسنعاود الاتصال بك."}, cta:true},
+    {id:'ia', k:['intelligence artificielle','chatgpt','robot','artificial intelligence','machine learning','ذكاء اصطناعي','الذكاء'],
+     r:{fr:"Pas de promesse magique : nous utilisons des outils solides (Power BI, Excel) et surtout un vrai contrôle des chiffres. L'objectif est que chaque chiffre mène à une décision.",
+        en:"No magic promises: we use solid tools (Power BI, Excel) and, above all, real checks on the numbers. The goal is that every number leads to a decision.",
+        ar:"لا وعود سحرية: نستعمل أدوات متينة (Power BI وExcel) والأهم مراقبة حقيقية للأرقام. الهدف أن يؤدي كل رقم إلى قرار."}},
+    {id:'merci', k:['merci','parfait','super','bravo','thanks','thank you','great','perfect','yaatik','saha','شكرا','شكرًا','يعطيك','بارك','ممتاز'],
+     r:{fr:"Avec plaisir. Si vous voulez aller plus loin, le diagnostic de 45 minutes est offert.",
+        en:"You are welcome. If you would like to go further, the 45 minute diagnostic is free.",
+        ar:"بكل سرور. إذا أردت أن تذهب أبعد، فالتشخيص لمدة 45 دقيقة مجاني."}, cta:true}
+  ];
+  const CHIPS = {
+    fr:[['Combien ça coûte ?','prix'],['Le diagnostic offert','diag'],['Mes données sont en désordre','desordre'],['Confidentialité','confid'],['Délai','delai'],['Vous contacter','contact']],
+    en:[['How much does it cost?','prix'],['The free diagnostic','diag'],['My data is messy','desordre'],['Confidentiality','confid'],['Timeframe','delai'],['Contact you','contact']],
+    ar:[['كم التكلفة؟','prix'],['التشخيص المجاني','diag'],['بياناتي غير مرتبة','desordre'],['السرية','confid'],['المدة','delai'],['التواصل معكم','contact']]
+  };
+  const norm = t => t.toLowerCase().normalize('NFD').replace(/[̀-ًͯ-ْ]/g,'').replace(/[إأآ]/g,'ا').replace(/ة/g,'ه').replace(/[^a-z0-9؀-ۿ ]/g,' ').replace(/\s+/g,' ').trim();
+  const KBn = KB.map(e => ({...e, kn:e.k.map(norm)}));
+  const find = q => {
+    const t = ' ' + norm(q) + ' ';
+    let best = null, score = 0;
+    KBn.forEach(e => {
+      let sc = 0;
+      e.kn.forEach(k => { if (k.length < 4 ? t.includes(' ' + k + ' ') : t.includes(k)) sc += k.includes(' ') ? 2 : 1; });
+      if (sc > score) { score = sc; best = e; }
+    });
+    return best;
+  };
+  const bot = document.getElementById('bot'), botBtn = document.getElementById('botBtn'), log = document.getElementById('botLog');
+  const chipsEl = document.getElementById('botChips'), bf = document.getElementById('botForm'), bin = document.getElementById('botIn');
+  const add = (who, text, cta) => {
+    const m = document.createElement('div'); m.className = 'msg ' + who; m.textContent = text; m.dir = 'auto';
+    if (cta) {
+      const a = document.createElement('a'); a.href = '#contact'; a.textContent = '\n' + T(UI.cta);
+      a.addEventListener('click', () => toggleBot(false)); m.appendChild(a);
+    }
+    log.appendChild(m); log.scrollTop = log.scrollHeight;
+  };
+  const reply = (text, cta) => {
+    const t = document.createElement('div'); t.className = 'msg b typing'; t.innerHTML = '<span></span><span></span><span></span>';
+    log.appendChild(t); log.scrollTop = log.scrollHeight;
+    setTimeout(() => { t.remove(); add('b', text, cta); }, reduce ? 0 : 550);
+  };
+  const ask = q => {
+    add('u', q);
+    const e = find(q);
+    if (e) reply(T(e.r), e.cta); else reply(T(UI.unknown), true);
+  };
+  CHIPS[LANG].forEach(([label, id]) => {
+    const b = document.createElement('button'); b.type = 'button'; b.className = 'chip'; b.textContent = label;
+    b.addEventListener('click', () => { add('u', label); const e = KB.find(x => x.id === id); reply(T(e.r), e.cta); });
+    chipsEl.appendChild(b);
+  });
+  let started = false;
+  const toggleBot = open => {
+    bot.classList.toggle('on', open); bot.setAttribute('aria-hidden', !open); botBtn.setAttribute('aria-expanded', open);
+    if (open) {
+      if (!started) { started = true; add('b', T(UI.hello)); }
+      setTimeout(() => bin.focus(), 300);
+    }
+  };
+  botBtn.addEventListener('click', () => toggleBot(!bot.classList.contains('on')));
+  document.getElementById('botX').addEventListener('click', () => { toggleBot(false); botBtn.focus(); });
+  addEventListener('keydown', e => {
+    if (e.key !== 'Escape') return;
+    if (bot.classList.contains('on')) { toggleBot(false); botBtn.focus(); } else setMenu(false);
+  });
+  bf.addEventListener('submit', e => { e.preventDefault(); const q = bin.value.trim(); if (!q) return; bin.value = ''; ask(q); });
+
+}
+</script>
+
+<script>
+{
+  const sec = document.getElementById('pouls'), fig = document.getElementById('cfig'), svg = document.getElementById('csvg'), panel = document.getElementById('panel3d');
+  const M = sec.dataset.months.split('|'), S = sec.dataset.sales.split(',').map(Number), TG = sec.dataset.target.split(',').map(Number), U = sec.dataset.unit;
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const fmt = v => Math.round(v).toLocaleString(document.documentElement.lang === 'en' ? 'en' : 'fr') + ' ' + U;
+  // Courbe lissée (Catmull-Rom) échantillonnée finement : position exacte pour le curseur
+  const sample = (vals, n = 24) => { const out = []; for (let i = 0; i < vals.length - 1; i++) { const p0 = vals[Math.max(i - 1, 0)], p1 = vals[i], p2 = vals[i + 1], p3 = vals[Math.min(i + 2, vals.length - 1)];
+    for (let k = 0; k < n; k++) { const t = k / n, t2 = t * t, t3 = t2 * t; out.push(.5 * ((2 * p1) + (-p0 + p2) * t + (2 * p0 - 5 * p1 + 4 * p2 - p3) * t2 + (-p0 + 3 * p1 - 3 * p2 + p3) * t3)); } }
+    out.push(vals[vals.length - 1]); return out; };
+  const sS = sample(S), sT = sample(TG), N = sS.length;
+  let W, H, X, Y, pad, cur = null, pos = .62, drawn = false;
+  const draw = () => {
+    W = fig.clientWidth; H = fig.clientHeight; const sm = W < 520;
+    pad = { l: sm ? 30 : 44, r: 8, t: 34, b: 28 };
+    const all = S.concat(TG), lo = Math.floor((Math.min(...all) - 6) / 10) * 10, hi = lo + Math.ceil((Math.max(...all) + 8 - lo) / 40) * 40;
+    X = i => pad.l + i / (N - 1) * (W - pad.l - pad.r); Y = v => pad.t + (1 - (v - lo) / (hi - lo)) * (H - pad.t - pad.b);
+    const pts = a => a.map((v, i) => X(i).toFixed(1) + ',' + Y(v).toFixed(1));
+    const ps = pts(sS), pt = pts(sT), d = a => 'M' + a.join('L');
+    const between = 'M' + ps.join('L') + 'L' + pt.slice().reverse().join('L') + 'Z';
+    const above = 'M' + pad.l + ',0L' + ps.join('L') + 'L' + (W - pad.r) + ',0Z', below = 'M' + pad.l + ',' + H + 'L' + ps.join('L') + 'L' + (W - pad.r) + ',' + H + 'Z';
+    let grid = '', step = (hi - lo) / 4;
+    for (let k = 0; k <= 4; k++) { const v = lo + k * step, y = Y(v); grid += `<line x1="${pad.l}" x2="${W - pad.r}" y1="${y}" y2="${y}" stroke="rgba(184,200,224,.12)"/>` + `<text x="${pad.l - 8}" y="${y + 4}" text-anchor="end" font-size="11" fill="#7F93B5">${Math.round(v)}</text>`; }
+    M.forEach((m, i) => { const x = X(i * 24); grid += `<line x1="${x}" x2="${x}" y1="${pad.t}" y2="${H - pad.b}" stroke="rgba(184,200,224,.07)"/>`; if (!sm || i % 2 === 0) grid += `<text x="${x}" y="${H - 8}" text-anchor="middle" font-size="11" fill="#7F93B5">${m}</text>`; });
+    svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
+    svg.innerHTML = `<defs>
+      <pattern id="hc" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="7" stroke="#74B4DA" stroke-width="1.3" opacity=".75"/></pattern>
+      <pattern id="hw" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="7" stroke="#fff" stroke-width="1.1" opacity=".55"/></pattern>
+      <linearGradient id="gs" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#74B4DA" stop-opacity=".22"/><stop offset="1" stop-color="#74B4DA" stop-opacity="0"/></linearGradient>
+      <clipPath id="ca"><path d="${above}"/></clipPath><clipPath id="cb"><path d="${below}"/></clipPath>
+      <filter id="gl" x="-10%" y="-40%" width="120%" height="180%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    </defs>${grid}
+    <g class="area"><path d="${d(ps)}L${W - pad.r},${H - pad.b}L${pad.l},${H - pad.b}Z" fill="url(#gs)"/>
+      <path d="${between}" fill="url(#hw)" clip-path="url(#ca)"/><path d="${between}" fill="rgba(116,180,218,.12)" clip-path="url(#cb)"/><path d="${between}" fill="url(#hc)" clip-path="url(#cb)"/></g>
+    <path class="ln t" pathLength="1" d="${d(pt)}" stroke="#fff" filter="url(#gl)"/>
+    <path class="ln" pathLength="1" d="${d(ps)}" stroke="#74B4DA" filter="url(#gl)"/>
+    <g id="cur"></g>`;
+    if (drawn || reduce) { fig.classList.remove('pre'); }
+    cursor(pos);
+  };
+  const tag = (x, y, txt, light, up) => {
+    const w = txt.length * 7.4 + 18, h = 24, ty = up ? y - 36 : y + 12, tx = Math.min(Math.max(x - w / 2, pad.l), W - pad.r - w);
+    return `<rect x="${tx}" y="${ty}" width="${w}" height="${h}" rx="4" fill="${light ? '#0B1C40' : '#10367D'}" stroke="${light ? 'rgba(255,255,255,.85)' : '#74B4DA'}" stroke-width="1.2"/><text class="tag" x="${tx + w / 2}" y="${ty + 16}" text-anchor="middle">${txt}</text>`;
+  };
+  const cursor = f => {
+    const g = svg.querySelector('#cur'); if (!g) return;
+    const i = Math.round(f * (N - 1)), x = X(i), vs = sS[i], vt = sT[i], ys = Y(vs), yt = Y(vt), sUp = ys < yt, bottom = H - pad.b;
+    g.innerHTML = `<line x1="${x}" x2="${x}" y1="${yt}" y2="${bottom}" stroke="rgba(255,255,255,.7)" stroke-width="1.2"/>
+      <line x1="${x + 3}" x2="${x + 3}" y1="${ys}" y2="${bottom}" stroke="#74B4DA" stroke-width="1.6" filter="url(#gl)"/>
+      <circle cx="${x}" cy="${yt}" r="5" fill="#0B1C40" stroke="#fff" stroke-width="2"/><circle cx="${x + 3}" cy="${ys}" r="5.5" fill="#74B4DA" stroke="#fff" stroke-width="1.5" filter="url(#gl)"/>
+      ${tag(x, yt, Math.round(vt) + '', true, !sUp)}${tag(x + 3, ys, Math.round(vs) + '', false, sUp)}`;
+    const mi = Math.min(Math.round(i / 24), M.length - 1);
+    document.getElementById('k-m').textContent = M[mi]; document.getElementById('k-s').textContent = fmt(vs); document.getElementById('k-t').textContent = fmt(vt);
+    const gp = (vs - vt) / vt * 100, kg = document.getElementById('k-g');
+    kg.textContent = (gp >= 0 ? '+' : '−') + Math.abs(gp).toFixed(1).replace('.', document.documentElement.lang === 'en' ? '.' : ',') + ' %'; kg.className = gp >= 0 ? 'up' : 'dn';
+  };
+  const ro = new ResizeObserver(draw); ro.observe(fig);
+  // Survol : le panneau se met à plat, les étiquettes suivent le curseur
+  let hovering = false, t0 = performance.now();
+  const move = e => { const r = fig.getBoundingClientRect(); pos = Math.min(Math.max((e.clientX - r.left - pad.l * r.width / W) / ((W - pad.l - pad.r) * r.width / W), 0), 1); cursor(pos); };
+  fig.addEventListener('pointerenter', () => { hovering = true; panel.classList.add('flat'); });
+  fig.addEventListener('pointerleave', () => { hovering = false; panel.classList.remove('flat'); t0 = performance.now() - 2400 - Math.asin(Math.max(-1, Math.min(1, (pos - .5) / .42))) / .00035; });
+  fig.addEventListener('pointermove', move); fig.addEventListener('pointerdown', move);
+  // Inclinaison 3D et parallaxe des cubes selon la souris
+  const cubesEl = [...sec.querySelectorAll('.cube')];
+  sec.addEventListener('pointermove', e => { if (reduce || matchMedia('(max-width:640px)').matches) return; const r = sec.getBoundingClientRect(), dx = (e.clientX - r.left) / r.width - .5, dy = (e.clientY - r.top) / r.height - .5;
+    if (!hovering) { panel.style.setProperty('--rx', (12 - dy * 8).toFixed(2) + 'deg'); panel.style.setProperty('--ry', (-7 + dx * 10).toFixed(2) + 'deg'); }
+    cubesEl.forEach((c, k) => { const z = (k % 3 + 1) * 14; c.style.setProperty('--px', (-dx * z).toFixed(1) + 'px'); c.style.setProperty('--py', (-dy * z).toFixed(1) + 'px'); }); });
+  // Apparition : tracé des courbes, puis balayage automatique tant qu'on ne survole pas
+  let visible = false;
+  const io = new IntersectionObserver(es => es.forEach(e => { visible = e.isIntersecting; if (visible && !drawn) { drawn = true; fig.classList.add('on'); setTimeout(() => fig.classList.remove('pre'), 2600); t0 = performance.now(); } }), { threshold: .3 });
+  io.observe(fig);
+  if (!reduce) { const loop = now => { if (visible && !hovering && drawn && now - t0 > 2400) { pos = .5 + .42 * Math.sin((now - t0 - 2400) * .00035); cursor(pos); } requestAnimationFrame(loop); }; requestAnimationFrame(loop); }
+}
+</script>
+</body>
+</html>
